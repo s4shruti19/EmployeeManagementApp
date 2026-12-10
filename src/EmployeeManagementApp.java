@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+//
 // 1. Interface defining the payroll contract
 interface Payable {
     double calculateMonthlyPay();
